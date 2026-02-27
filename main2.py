@@ -155,3 +155,5 @@ class DogalSifrelemeSoft(ctk.CTk):
 if __name__ == "__main__":
     app = DogalSifrelemeSoft()
     app.mainloop()
+
+    #dnm
